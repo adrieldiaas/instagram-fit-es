@@ -1,0 +1,19 @@
+{
+  "perfil": "@fitconsofia",
+  "versaoApi": "v27.0",
+  "cores": { "fundo": "#FFF8EE", "texto": "#1F3B2D", "destaque": "#E4572E", "apoio": "#CFE5C4" },
+  "segundosPorTela": 4,
+  "fusoPadrao": "-05:00",
+  "horarios": ["08:00", "13:00", "20:00"],
+  "perfisParaMinerar": [
+    "@prof.amarelo",
+    "@kivenro.flexibility",
+    "@datosinteresantes.123",
+    "@laguarida01",
+    "@vida.sanay.cacera",
+    "@recetasfaciles_conbeatriz",
+    "@ketoacademia_",
+    "@simplesalud.shop"
+  ],
+  "novosPerfisPorSemana": 10
+}

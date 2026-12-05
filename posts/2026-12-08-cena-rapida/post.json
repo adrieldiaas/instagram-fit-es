@@ -1,0 +1,13 @@
+{
+  "tipo": "reel",
+  "estado": "rascunho",
+  "data": "2026-12-08T20:00:00-05:00",
+  "legenda": "¿Sin ideas para la cena? Arma tu plato así 🥗\n\nElige uno de cada grupo y tienes una cena completa con lo que haya en casa.\n\nEnvíaselo a quien siempre pregunta qué hay de cenar.\n\n#cenasaludable #recetasfit #comidasana #habitossaludables",
+  "telas": [
+    { "etiqueta": "CENA FÁCIL", "titulo": "Arma tu cena en 3 pasos" },
+    { "titulo": "1. Verduras", "texto": "Medio plato: brócoli, calabacín, tomate o ensalada." },
+    { "titulo": "2. Proteína", "texto": "Huevo, pollo, pescado, tofu o frijoles/alubias." },
+    { "titulo": "3. Energía", "texto": "Arroz integral, papa, quinoa o tortilla de maíz." },
+    { "etiqueta": "GUÁRDALO", "titulo": "¿Cuál es tu combinación?" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "instagram-fit-es",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "criar": "node src/criar.mjs",
+    "ver": "node src/ver.mjs",
+    "aprovar": "node src/aprovar.mjs",
+    "minerar": "node src/minerar.mjs",
+    "publicar": "node src/publicar.mjs",
+    "testar": "node --test"
+  }
+}

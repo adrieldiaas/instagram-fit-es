@@ -1,0 +1,12 @@
+{
+  "tipo": "carrossel",
+  "estado": "rascunho",
+  "data": "2026-12-07T08:00:00-05:00",
+  "legenda": "Desayuno listo desde la noche anterior 🍓\n\nMezcla, refrigera y por la mañana solo agrega la fruta. Guárdalo para tu próxima compra.\n\nContiene avena, lácteos y semillas.\n\n¿Con qué fruta lo prepararías?\n\n#recetasfit #desayunosaludable #recetasfaciles #avena",
+  "telas": [
+    { "etiqueta": "RECETA FIT", "titulo": "Avena cremosa sin cocinar", "texto": "5 minutos esta noche y mañana desayunas sin prisa." },
+    { "titulo": "Necesitas", "lista": ["40 g de avena", "120 ml de leche", "100 g de yogur natural", "1 cucharada de chía", "Fruta a tu gusto"] },
+    { "titulo": "Así se prepara", "lista": ["Mezcla todo menos la fruta", "Tapa y refrigera toda la noche", "Remueve por la mañana", "Agrega la fruta y disfruta"] },
+    { "etiqueta": "GUÁRDALA", "titulo": "¿Con qué fruta la harías?", "texto": "Te leo en los comentarios." }
+  ]
+}
