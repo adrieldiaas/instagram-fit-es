@@ -1,0 +1,1120 @@
+{
+  "geradoEm": "2026-12-05T20:02:06.908Z",
+  "perfis": [
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "engajamento": 15.24,
+      "posts": 25
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "engajamento": 11.32,
+      "posts": 30
+    },
+    {
+      "perfil": "ketoacademia_",
+      "seguidores": 381993,
+      "engajamento": 4.6,
+      "posts": 30
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "engajamento": 4.43,
+      "posts": 30
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "engajamento": 2.39,
+      "posts": 30
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "engajamento": 2.17,
+      "posts": 30
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "engajamento": 2.11,
+      "posts": 30
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "engajamento": 0.44,
+      "posts": 30
+    }
+  ],
+  "hashtags": [
+    {
+      "hashtag": "#metabolismofuerte",
+      "usos": 2,
+      "forca": 3.4
+    },
+    {
+      "hashtag": "#motivacionfit",
+      "usos": 2,
+      "forca": 3.31
+    },
+    {
+      "hashtag": "#espinha",
+      "usos": 2,
+      "forca": 3.16
+    },
+    {
+      "hashtag": "#cuidadoscomapele",
+      "usos": 2,
+      "forca": 3.16
+    },
+    {
+      "hashtag": "#skincare",
+      "usos": 2,
+      "forca": 3.16
+    },
+    {
+      "hashtag": "#dermatologia",
+      "usos": 2,
+      "forca": 3.16
+    },
+    {
+      "hashtag": "#recetassaludables",
+      "usos": 13,
+      "forca": 2.55
+    },
+    {
+      "hashtag": "#comobajardepesorapido",
+      "usos": 2,
+      "forca": 2.5
+    },
+    {
+      "hashtag": "#kidneystones",
+      "usos": 6,
+      "forca": 2.48
+    },
+    {
+      "hashtag": "#jugo",
+      "usos": 2,
+      "forca": 2.48
+    },
+    {
+      "hashtag": "#remediosnaturales",
+      "usos": 4,
+      "forca": 2.34
+    },
+    {
+      "hashtag": "#perderpesoencasa",
+      "usos": 2,
+      "forca": 2.31
+    },
+    {
+      "hashtag": "#recetafit",
+      "usos": 2,
+      "forca": 2.27
+    },
+    {
+      "hashtag": "#estilodevidasano",
+      "usos": 2,
+      "forca": 2.25
+    },
+    {
+      "hashtag": "#clavodeolor",
+      "usos": 2,
+      "forca": 2.21
+    },
+    {
+      "hashtag": "#nutricioninteligente",
+      "usos": 3,
+      "forca": 2.19
+    },
+    {
+      "hashtag": "#acne",
+      "usos": 3,
+      "forca": 2.15
+    },
+    {
+      "hashtag": "#comoadelgazar",
+      "usos": 3,
+      "forca": 1.91
+    },
+    {
+      "hashtag": "#desintoxicacionnatural",
+      "usos": 4,
+      "forca": 1.84
+    },
+    {
+      "hashtag": "#challenge",
+      "usos": 4,
+      "forca": 1.78
+    },
+    {
+      "hashtag": "#dietaparaperderpeso",
+      "usos": 4,
+      "forca": 1.73
+    },
+    {
+      "hashtag": "#teparaadelgazar",
+      "usos": 4,
+      "forca": 1.73
+    },
+    {
+      "hashtag": "#saluddigestiva",
+      "usos": 3,
+      "forca": 1.65
+    },
+    {
+      "hashtag": "#yogapose",
+      "usos": 5,
+      "forca": 1.64
+    },
+    {
+      "hashtag": "#ketoacademia",
+      "usos": 3,
+      "forca": 1.56
+    },
+    {
+      "hashtag": "#resultadosreales",
+      "usos": 5,
+      "forca": 1.51
+    },
+    {
+      "hashtag": "#menusaludable",
+      "usos": 3,
+      "forca": 1.5
+    },
+    {
+      "hashtag": "#trucoscaseros",
+      "usos": 20,
+      "forca": 1.47
+    },
+    {
+      "hashtag": "#treinoemcasa",
+      "usos": 11,
+      "forca": 1.46
+    },
+    {
+      "hashtag": "#adelgazarrápido",
+      "usos": 6,
+      "forca": 1.41
+    },
+    {
+      "hashtag": "#transformacionreal",
+      "usos": 5,
+      "forca": 1.38
+    },
+    {
+      "hashtag": "#recetasketo",
+      "usos": 14,
+      "forca": 1.36
+    },
+    {
+      "hashtag": "#yoga",
+      "usos": 13,
+      "forca": 1.35
+    },
+    {
+      "hashtag": "#vientreplano",
+      "usos": 6,
+      "forca": 1.3
+    },
+    {
+      "hashtag": "#reto15dias",
+      "usos": 6,
+      "forca": 1.29
+    },
+    {
+      "hashtag": "#keto",
+      "usos": 20,
+      "forca": 1.26
+    },
+    {
+      "hashtag": "#cuerposaludable",
+      "usos": 4,
+      "forca": 1.25
+    },
+    {
+      "hashtag": "#mahadev",
+      "usos": 5,
+      "forca": 1.22
+    },
+    {
+      "hashtag": "#huevo",
+      "usos": 2,
+      "forca": 1.19
+    },
+    {
+      "hashtag": "#stretching",
+      "usos": 22,
+      "forca": 1.18
+    }
+  ],
+  "falhas": [],
+  "achados": [
+    {
+      "perfil": "ketoacademia_",
+      "seguidores": 381993,
+      "vezesAcimaDaMedia": 16.17,
+      "curtidas": 96704,
+      "comentarios": 62504,
+      "formato": "REELS",
+      "data": "2026-08-09T18:33:52+0000",
+      "link": "https://www.instagram.com/reel/Db1FYEOqHqY/",
+      "legenda": "🥚✨ ¿Sabías que puedes preparar una mayonesa casera cremosa con ingredientes súper sencillos y sin tener que comprarla en el supermercado? 😍\n\nEsta versión es fácil, rápida y perfecta para acompañar tus comidas keto. 🥑💚\n\nY si quieres variar para no comer siempre lo mismo, te preparé 5 mayonesas keto caseras con sus cantidades exactas y el paso a paso. 🤤🔥\n\n👇 Comenta “MAYONESA” y sígueme para enviártelas gratis por mensaje. 📩\n\n¿Cuál usarías primero: ajo, aguacate, picante o hierbas? 👀👇\n\n#Keto #RecetasKeto #MayonesaKeto #KetoFacil #RecetasSaludables"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 11.66,
+      "curtidas": 575462,
+      "comentarios": 633,
+      "formato": "REELS",
+      "data": "2026-10-21T17:00:02+0000",
+      "link": "https://www.instagram.com/reel/Dew5TWqFN0b/",
+      "legenda": "TRUCOS CASEROS PARA QUITAR MOLESTIAS DE TUS PIES Y TU CUERPO\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 11.65,
+      "curtidas": 51869,
+      "comentarios": 255,
+      "formato": "REELS",
+      "data": "2026-09-29T20:40:33+0000",
+      "link": "https://www.instagram.com/reel/Dd4o2ZZzL5Z/",
+      "legenda": "El magnesio ayuda a prevenir los cálculos renales de oxalato de calcio, que son los más frecuentes. Antes de consumir cualquier suplemento, consulte estrictamente con un médico. #salud #vidasana #kidneystones #bienestar #consejos"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 9.58,
+      "curtidas": 65307,
+      "comentarios": 830,
+      "formato": "REELS",
+      "data": "2026-12-02T22:15:59+0000",
+      "link": "https://www.instagram.com/reel/DgdmkQ0RFmF/",
+      "legenda": "Você sabia que o tríceps é quase dois terços do seu braço? 💪\n\nPor isso, se você quer braço mais grosso, o tríceps importa mais que o bíceps. E a flexão diamante, com as mãos juntas, faz o tríceps e o peito trabalharem mais do que a flexão com as mãos afastadas.\n\nComo fazer: polegares e indicadores juntos embaixo do peito e cotovelos colados ao corpo, nunca abertos (cotovelo aberto joga a força no ombro e no cotovelo). Desce em 2 segundos e sobe com força.\nSemana 1: de joelhos, 3 séries de 10.\nSemana 2: mãos num degrau, 3 séries de 10.\nSemana 3: no chão, 5 séries de 6.\nSemana 4: 6 séries de 5, com 1 segundo de pausa lá embaixo.\n\nEm 30 dias, você sai da flexão de joelhos e chega na flexão diamante no chão.\n\nSalva pra fazer hoje e manda pra quem só treina bíceps 😅\n\n#flexaodiamante #triceps #flexao #treinoemcasa #desafio30dias"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 9.4,
+      "curtidas": 519421,
+      "comentarios": 2176,
+      "formato": "REELS",
+      "data": "2026-11-23T22:22:04+0000",
+      "link": "https://www.instagram.com/reel/DgGcDypNPVH/",
+      "legenda": "Krishna Ji’s challenge to everyone !\n\nA daily stretching routine to become flexible in less than 7 days is available by clicking the link in my bio ✅\n\nIt’s suitable for beginners and advanced levels, and there’s absolutely no need for equipment or weights ❌\n\n#krishna #yoga #flexibility #stretching #mobility"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 8.34,
+      "curtidas": 51413,
+      "comentarios": 1445,
+      "formato": "REELS",
+      "data": "2026-11-23T23:13:21+0000",
+      "link": "https://www.instagram.com/reel/DgGhnXBROgI/"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 7.75,
+      "curtidas": 39953,
+      "comentarios": 356,
+      "formato": "REELS",
+      "data": "2026-09-29T01:46:56+0000",
+      "link": "https://www.instagram.com/reel/Dd2nD_lgcgb/"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 7.09,
+      "curtidas": 394059,
+      "comentarios": 827,
+      "formato": "REELS",
+      "data": "2026-12-03T17:52:24+0000",
+      "link": "https://www.instagram.com/reel/DgftTLutGeF/",
+      "legenda": "Two different levels of flexibility... 😂\n\nA daily stretching routine to become more flexible in just 7 days is available in my bio ✅\n\nIt’s suitable for beginners/advanced levels, and there’s absolutely no need for equipment or weights ❌\n\n#flexibility #yoga #mobility #stretching #challenge"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 6.37,
+      "curtidas": 26752,
+      "comentarios": 4285,
+      "formato": "REELS",
+      "data": "2025-11-17T23:53:37+0000",
+      "link": "https://www.instagram.com/reel/DRLTzZmiSpc/",
+      "legenda": "Un hígado limpio en cuatro días… sí, es posible cuando tu metabolismo deja de estar saturado. Este detox natural es solo una muestra de lo que pasa cuando aplicas los 3 pilares del Reto 15 Días: activación metabólica, menús personalizados y recetas que limpian tu sistema mientras reducen ansiedad. Si quieres un cuerpo más ligero, una barriga menos inflamada y energía real durante el día, di “yo quiero” o toca el link en la biografía ahora mismo antes de que cerremos cupos. Si quieres recibirlo directo, escribe “reto” y te lo envío.\n-\n-\n-\n-\n#reto15dias #adelgazar2025 #quemargrasarapido #vientreplano #desintoxicacionnatural #limpiardetox #metabolismofemenino #perderpesoenespanol #saludableyfeliz #mujeresqueadelgazan #transformacionreal #metabolicoboost #grasaabdominalfuera #vidasana #motivacionfit #habitosquefuncionan #energiasaludable #recetassaludables #menussaludables #ritualdetox #ansiedadfuera #quemaabdominal #nutricioninteligente #resultadosreales #quedebella #ligerayfirme #metabolismofuerte #quemagrasaenespanol #adelgazamientorapido #quieromicambio"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 6.32,
+      "curtidas": 44572,
+      "comentarios": 40,
+      "formato": "REELS",
+      "data": "2026-12-03T00:53:47+0000",
+      "link": "https://www.instagram.com/reel/Dgd4s7IRUc1/",
+      "legenda": "Você sabia que cada tipo de espinha pede um cuidado diferente? 🧴\n\nCravo branco, cravo preto, espinha vermelha, as bolinhas embaixo da pele e a espinha profunda não são a mesma coisa. Por isso, tratar todas do mesmo jeito costuma não resolver.\n\nComo fazer:\nCravo branco: adesivo de espinha durante a noite.\nCravo preto: ácido salicílico, que entra no poro e desentope.\nEspinha vermelha: peróxido de benzoíla só em cima dela e pouquinho, porque pode ressecar a pele.\nBolinhas: retinol com paciência, umas 8 semanas, e protetor solar de dia.\nEspinha profunda: nenhum creme alcança. Essa é com o dermatologista.\n\nE nunca esprema: isso empurra a inflamação mais pro fundo e pode deixar cicatriz.\n\nSalva pra lembrar antes de cutucar a próxima e manda pra quem vive espremendo espinha 😅\n\n#espinha #acne #cuidadoscomapele #skincare #dermatologia"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 5.02,
+      "curtidas": 25960,
+      "comentarios": 207,
+      "formato": "REELS",
+      "data": "2026-10-20T14:46:26+0000",
+      "link": "https://www.instagram.com/reel/DeuFAc_RfF5/",
+      "legenda": "Ralla una zanahoria y Agrégala limón y miel..."
+    },
+    {
+      "perfil": "ketoacademia_",
+      "seguidores": 381993,
+      "vezesAcimaDaMedia": 4.65,
+      "curtidas": 25757,
+      "comentarios": 18663,
+      "formato": "REELS",
+      "data": "2026-08-06T15:50:04+0000",
+      "link": "https://www.instagram.com/reel/DbtEy0KMwzs/",
+      "legenda": "🌿✨ ¿Habías visto esta combinación antes?\n\nEl clavo de olor, el limón, la canela, el jengibre y la cúrcuma son ingredientes muy populares en infusiones tradicionales. ☕🍋\n\nSi quieres preparar esta bebida correctamente y conocer las cantidades exactas, cómo tomarla y qué errores evitar, he preparado un protocolo gratuito para ti. 📖💚\n\n👇 Comenta la palabra “CLAVOS” y te lo enviaré gratis por mensaje.\n\n💬 ¿Ya has probado alguna vez una infusión con clavo de olor? ¡Te leo en comentarios! 👇\n\n#keto #Infusiones #RemediosNaturales #Bienestar #SaludDigestiva"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 4.47,
+      "curtidas": 23287,
+      "comentarios": 137,
+      "formato": "REELS",
+      "data": "2026-09-17T02:41:51+0000",
+      "link": "https://www.instagram.com/reel/DdXz5LDgRe1/",
+      "legenda": "Avena con piña"
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 4.44,
+      "curtidas": 19944,
+      "comentarios": 45,
+      "formato": "REELS",
+      "data": "2026-10-05T14:53:14+0000",
+      "link": "https://www.instagram.com/reel/DeHd5YduUNb/",
+      "legenda": "El magnesio participa en el metabolismo de la glucosa y en el funcionamiento normal de la insulina. Algunos estudios han observado que una ingesta adecuada o la suplementación, especialmente cuando existe una deficiencia de magnesio, podría favorecer la sensibilidad a la insulina y ciertos parámetros del control glucémico.\n\nImportante: el magnesio no cura la diabetes ni reemplaza la medicación, la alimentación o el seguimiento médico. La evidencia actual no recomienda suplementarlo específicamente para controlar la glucosa en personas sin deficiencia. Antes de consumir cualquier suplemento, consulte estrictamente con su médico. #salud #bienestar #vidasana #consejos #diabetes"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 4.3,
+      "curtidas": 211187,
+      "comentarios": 643,
+      "formato": "REELS",
+      "data": "2026-10-18T17:00:05+0000",
+      "link": "https://www.instagram.com/reel/DepK5UOALte/",
+      "legenda": "VASELINA CON REMOLACHA, CAFÉ, ACEITE DE OLIVA Y BICARBONATO\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 4.2,
+      "curtidas": 20631,
+      "comentarios": 1838,
+      "formato": "REELS",
+      "data": "2025-11-14T17:42:33+0000",
+      "link": "https://www.instagram.com/reel/DRC6419CfEu/",
+      "legenda": "Pon limón en la sandía… y descubre por qué miles de mujeres lo están usando como truco para activar el metabolismo y reducir la inflamación desde la primera semana. Este simple paso es parte del Reto 15 Días, donde aplicamos los tres pilares reales del adelgazamiento: activar enzimas digestivas, menú personalizado y té termolipasa para acelerar la quema de grasa. Si quieres empezar hoy y sentir resultados rápidos, di “yo quiero” o haz clic en el link de la biografía. Y si quieres recibir el plan completo en privado, comenta “reto” ahora mismo.\n\n-\n-\n-\n-\n#adelgazarrápido #comoadelgazar #dietaparaperderpeso #comobajardepesorapido #perderpesoencasa #menusaludable #metabolismorapido #quemargrasa #jugo verde #sandíaparadelgazar #limónparabajar de peso #recetassaludables #vidasaludable #estilodevidasano #hábitosparadelgazar #teparaadelgazar #motivaciónparaadelgazar #objetivoadelgazar #transformaciónfitness #recetafit #planparabajardepeso #ayunointermitente #comoperderpesorapido #sinansiedad #pierdepesoahora #bajarpeso2025 #cuerposaludable #dietafácil #quémagrasa natural #desintoxicación"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 3.92,
+      "curtidas": 27402,
+      "comentarios": 110,
+      "formato": "REELS",
+      "data": "2026-11-28T16:47:05+0000",
+      "link": "https://www.instagram.com/reel/DgSt0z2ReTR/",
+      "legenda": "Você sabia que dá pra fazer uma cãibra na panturrilha soltar mais rápido? 🦵\n\nNa cãibra, o nervo continua mandando o músculo contrair, e a panturrilha trava dura feito pedra, com os dedos do pé apontando pra baixo.\n\nComo fazer: estica a perna, segura os dedos do pé e puxa eles na direção da canela. Se não alcançar, usa uma toalha, ou levanta e pisa firme no chão com essa perna esticada pra trás. Segura uns 30 segundos respirando fundo e solta devagar. Depois, massageia a panturrilha de leve.\n\nAlongar a panturrilha antes de dormir pode diminuir as cãibras de noite. E se ela aparecer quase toda noite, vale conversar com um médico.\n\nSalva pra lembrar na próxima cãibra e manda pra quem sempre acorda com ela 😬\n\n#caibra #panturrilha #alongamento #treinoemcasa #semacademia"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 3.89,
+      "curtidas": 215007,
+      "comentarios": 869,
+      "formato": "REELS",
+      "data": "2026-11-23T16:47:07+0000",
+      "link": "https://www.instagram.com/reel/DgF12E2tkJU/",
+      "legenda": "Keeping up with this pose 😏\n\nStart improving your flexibility in as little as 7 days with my daily stretching routine — link in my bio ✅\n\nIt’s beginner-friendly, easy to follow, and requires absolutely no equipment ❌\n\n#mobility #mahadev #stretching #yogapose #extremechallenge"
+    },
+    {
+      "perfil": "ketoacademia_",
+      "seguidores": 381993,
+      "vezesAcimaDaMedia": 3.59,
+      "curtidas": 29489,
+      "comentarios": 11232,
+      "formato": "REELS",
+      "data": "2026-08-17T16:20:04+0000",
+      "link": "https://www.instagram.com/reel/DcJdBucsDLZ/",
+      "legenda": "¿Te sientes hinchada, con antojos, cansancio o te cuesta bajar de peso aunque sientas que estás haciendo las cosas bien? 👀\n\nTu hidratación, tus electrolitos, el estrés, el sueño y tu salud digestiva pueden influir mucho más de lo que imaginas en cómo te sientes cada día.\n\nY hay ciertas señales que muchas veces pasamos por alto. 👇\n\nComenta “DULCE” y te envío GRATIS mi guía con las 7 señales de que tu microbiota podría estar saboteando tu peso. 📲💚\n\nGuárdalo para volver a verlo y compártelo con esa persona que siempre se siente hinchada.\n\n#keto #ketolifestyle #transformatuvida #recetassaludables"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 3.47,
+      "curtidas": 171428,
+      "comentarios": 91,
+      "formato": "REELS",
+      "data": "2026-10-15T01:00:02+0000",
+      "link": "https://www.instagram.com/reel/DefusRwjlm_/",
+      "legenda": "¡MIRA COMO REACCIONAN TUS ALIMENTOS CUANDO LOS PONES A PRUEBA!\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 3.06,
+      "curtidas": 143136,
+      "comentarios": 2800,
+      "formato": "REELS",
+      "data": "2026-10-15T12:00:04+0000",
+      "link": "https://www.instagram.com/reel/Deg6L0Ajltx/",
+      "legenda": "¿TE DUELEN LOS TALONES? PRESTA ATENCIÓN A LO QUE COMES\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 2.91,
+      "curtidas": 17761,
+      "comentarios": 555,
+      "formato": "REELS",
+      "data": "2026-11-20T21:42:34+0000",
+      "link": "https://www.instagram.com/reel/Df-pN-hvUXC/"
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 2.65,
+      "curtidas": 11788,
+      "comentarios": 67,
+      "formato": "REELS",
+      "data": "2026-10-14T02:39:19+0000",
+      "link": "https://www.instagram.com/reel/DedVEJXzEjW/",
+      "legenda": "🫀💙 ¡Cuidar tu colesterol empieza con pequeños hábitos!\n\n🥑 Incorporar grasas saludables, 🥦 comer más fibra y 💧 mantener una buena hidratación son pasos que pueden acompañar tu salud cardiovascular.\n\n✨ Recordá: una alimentación equilibrada y el movimiento diario pueden marcar la diferencia.\n\n💙 ¡Tu corazón te lo va a agradecer! #salud #bienestar #vidasana #consejos #aprendizajeparatodos"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 2.6,
+      "curtidas": 12276,
+      "comentarios": 1301,
+      "formato": "REELS",
+      "data": "2025-11-30T19:16:26+0000",
+      "link": "https://www.instagram.com/reel/DRsSTNVCaDZ/",
+      "legenda": "🔥 ¿Quién te dijo que la diabetes no se puede controlar? La ciencia ya demostró que con alimentos naturales, como la granada, puedes reducir inflamación, mejorar la sensibilidad a la insulina y equilibrar tus niveles de azúcar. A veces no es falta de fuerza… es falta de información correcta. Tu salud cambia cuando descubres lo que nadie te enseñó.\nSi este contenido te aporta, sígueme, dale like o comparte para ayudar a más personas que necesitan esta información urgente.\n-\n-\n-\n-\n-\n-\n\n-\n-\n-\n-\n-\n\n#controlardiabetes #alimentossaludablesparadiabeticos #granadabeneficios #azúcarensangreestable #vidasaludablediaria #nutricióninteligente #saludmetabólica #equilibriocorporal #prevencióndiabetes #bienestardiario #comidaparalasalud #hábitossaludconscientes #vidasimpleysaludable #educaciónensalud #recuperatusalud #rutinasdebienestar #saludparatodos #motivaciónparasalud #tipsparadiabeticos #dietasaludable #cambiatushábitos #vivemejorcada día #informaciónqueayuda #saludpreventiva #comidasnaturales #cuidadotuvida #saludfuerte #metabolismoarmónico #nutriciónparaelbienestar #transformatusalud"
+    },
+    {
+      "perfil": "ketoacademia_",
+      "seguidores": 381993,
+      "vezesAcimaDaMedia": 2.45,
+      "curtidas": 19151,
+      "comentarios": 7989,
+      "formato": "REELS",
+      "data": "2026-09-18T10:42:01+0000",
+      "link": "https://www.instagram.com/reel/DdbPo_GueMw/",
+      "legenda": "🌿 ¿Tienes clavo de olor en casa? Entonces guarda este vídeo.\n\nEsta pequeña especia contiene eugenol y otros compuestos vegetales que han despertado interés por su actividad antioxidante y antiinflamatoria. También se utiliza tradicionalmente en infusiones y por su intenso aroma. ✨\n\nEso sí: que sea natural no significa que sustituya medicamentos ni tratamientos, y algunos de los usos populares del clavo todavía no están demostrados en personas.\n\n📩 Comenta “CLAVO” y te envío GRATIS mi guía con sus beneficios, formas de consumirlo y precauciones.\n\nY si quieres aprender a organizar mejor tu alimentación, dentro de la guía encontrarás acceso a mi recetario de 200 recetas keto. 🥑💚\n\n#ClavoDeOlor #RemediosNaturales #AlimentacionSaludable #KetoAcademia #RecetasKeto Bienestar HabitosSaludables"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 2.19,
+      "curtidas": 13451,
+      "comentarios": 390,
+      "formato": "REELS",
+      "data": "2026-11-22T23:58:34+0000",
+      "link": "https://www.instagram.com/reel/DgEBvV4R1eE/"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 2.14,
+      "curtidas": 13246,
+      "comentarios": 347,
+      "formato": "REELS",
+      "data": "2026-11-26T04:10:05+0000",
+      "link": "https://www.instagram.com/reel/DgMM_rNRr68/"
+    },
+    {
+      "perfil": "ketoacademia_",
+      "seguidores": 381993,
+      "vezesAcimaDaMedia": 2.05,
+      "curtidas": 11853,
+      "comentarios": 8073,
+      "formato": "REELS",
+      "data": "2026-09-08T10:41:19+0000",
+      "link": "https://www.instagram.com/reel/DdBfm96qeq6/",
+      "legenda": "¿Sabes qué le pasa a tu cuerpo cada vez que comes un huevo? 🥚 Te lo explico paso a paso — y no es lo que te imaginas.\nComenta HUEVO y te mando 5 recetas deliciosas para que no te aburras de comerlo 👇\n#huevo #proteina #nutricion #alimentacionsaludable #ketoacademia"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 1.96,
+      "curtidas": 11342,
+      "comentarios": 287,
+      "formato": "REELS",
+      "data": "2025-10-17T17:57:22+0000",
+      "link": "https://www.instagram.com/reel/DP62T81CRYj/",
+      "legenda": "El agua de clavo es uno de los secretos naturales más poderosos para reducir la inflamación y mejorar la circulación en las manos. Su efecto antiinflamatorio y antioxidante ayuda a aliviar el dolor y la rigidez, dejando tu piel más suave y saludable. Este remedio casero es 100% natural y fácil de preparar en casa, perfecto para quienes buscan bienestar sin químicos.\n-\n\n#aguadeclavo #clavodeolor #remediocasero #antinflamatorionatural #manosinflamadas #remediosnaturales #saludnatural #cuidadonatural #bellezanatural #remediosparalasalud #cuidadodelapiel #hinchazóndemanos #remediosdeplantas #plantasmedicinales #vidanatural #recetasnaturales #remedioscaseros #antioxidante #bienestarnatural #curenatural #secretosdebelleza #cuerpoymente #remediosabuelita #productosnaturales #sinquímicos #naturalezapura #tésaludable #ritualnatural #remediosorganicos #saludybienestar"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 1.94,
+      "curtidas": 107317,
+      "comentarios": 318,
+      "formato": "REELS",
+      "data": "2026-11-21T07:57:24+0000",
+      "link": "https://www.instagram.com/reel/Df_vndmNYpk/",
+      "legenda": "Try This Transition ✅\n\nAnd if it still doesn’t work, check out my bio to discover the full version of my daily stretching routine !\n\nYou can follow it and get your first results in under 7 days—even if you’re starting from zero 💪\n\nIt’s suitable even if you’re stiff as a board, and you don’t need any equipment ❌\n\n#bakihanma #yogapose #stretchingpose #hipmobility #flexibilitytutorial"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 1.89,
+      "curtidas": 105133,
+      "comentarios": 140,
+      "formato": "REELS",
+      "data": "2026-11-21T13:41:37+0000",
+      "link": "https://www.instagram.com/reel/DgAXA2mNeXs/",
+      "legenda": "Try This Transition With Me!\n\nStart improving your flexibility in as little as 7 days with my daily stretching routine — link in my bio ✅\n\nIt’s beginner-friendly, easy to follow, and requires absolutely no equipment ❌\n\n#stretching #extremechallenge #yogapose #mobility #flexibility"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 1.83,
+      "curtidas": 11389,
+      "comentarios": 273,
+      "formato": "REELS",
+      "data": "2026-11-29T02:46:39+0000",
+      "link": "https://www.instagram.com/reel/DgTlMVjx9do/"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 1.77,
+      "curtidas": 11510,
+      "comentarios": 98,
+      "formato": "REELS",
+      "data": "2026-11-16T18:18:40+0000",
+      "link": "https://www.instagram.com/reel/Dfz-n-LPGyu/"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 1.75,
+      "curtidas": 97521,
+      "comentarios": 142,
+      "formato": "REELS",
+      "data": "2026-11-29T17:47:36+0000",
+      "link": "https://www.instagram.com/reel/DgVZicJNMw9/",
+      "legenda": "This spinal extension is a game changer !\n\nIf you start flexing your upper back, you lose the game...\n\nAnd if it still doesn’t work, check out my bio to discover the full version of my daily stretching routine ✅\n\nYou can follow it and get your first results in under 7 days—even if you’re starting from zero 💪\n\nIt’s suitable even if you’re stiff as a board, and you don’t need any equipment ❌\n\n#bakihanma #animepose #yogatutorial #forwardbend #stretching"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 1.74,
+      "curtidas": 8286,
+      "comentarios": 306,
+      "formato": "REELS",
+      "data": "2026-10-05T18:28:22+0000",
+      "link": "https://www.instagram.com/reel/DeH2dm_xjUC/",
+      "legenda": "El 90% de las personas no lo sabe..."
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 1.68,
+      "curtidas": 7072,
+      "comentarios": 170,
+      "formato": "REELS",
+      "data": "2026-10-19T14:07:21+0000",
+      "link": "https://www.instagram.com/reel/DerbuvTzPWh/",
+      "legenda": "🫘💧 ¿Sabías que lo que comes y bebes puede influir en la formación de cálculos renales? 😱\n\n🥤 Algunas bebidas y hábitos alimenticios pueden aumentar el riesgo, mientras que otros pueden ayudarte a cuidar tus riñones.\n\n💚 La prevención comienza con pequeños cambios: mantenerte hidratado, moderar el consumo de sal y elegir una alimentación equilibrada.\n\n📘 ¿Quieres aprender más sobre los cálculos renales?\n\nCreamos una guía digital donde descubrirás cómo se forman, qué tratamientos existen y qué puedes hacer para reducir el riesgo de volver a padecerlos.\n\n🔗 Encuéntrala en el enlace de nuestra biografía o comenta “CÁLCULO” y te enviamos la información.\n\n⚠️ Recuerda: ningún alimento elimina por sí solo los cálculos renales. Las recomendaciones dependen del tipo de cálculo y de cada persona.\n\n#salud #kidneystones #bienestar #vidasana #aprendizajeparatodos"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 1.65,
+      "curtidas": 7380,
+      "comentarios": 448,
+      "formato": "REELS",
+      "data": "2026-09-15T01:41:24+0000",
+      "link": "https://www.instagram.com/reel/DdSjYMSAhXb/",
+      "legenda": "Aumenta tu masa muscular con este delicioso batido\n\n #gym #entrenamiento #gymrat"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 1.63,
+      "curtidas": 90449,
+      "comentarios": 236,
+      "formato": "REELS",
+      "data": "2026-11-19T13:48:34+0000",
+      "link": "https://www.instagram.com/reel/Df7OOh8tlY2/",
+      "legenda": "A steady gaze, calm breath, focused mind, and grounded feet — the foundations of a strong practice and strong character\n\nStart improving your flexibility in as little as 7 days with my daily stretching routine — link in bio ✅\n\nBeginner-friendly, easy to follow, and requires absolutely no equipment ❌\n\n#stretchingpose #extremechallenge #yogapractice #mahadev #mobility"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 1.54,
+      "curtidas": 6831,
+      "comentarios": 919,
+      "formato": "FEED",
+      "data": "2025-10-19T15:47:22+0000",
+      "link": "https://www.instagram.com/p/DP_xKhJjmgo/",
+      "legenda": "VAMOS A EMPEZAR EL RETO! -10k🔥\n(Abrimos un nuevo grupo) Navidad\n\nSígueme y Comenta “YO QUIERO” antes de que termine para obtener tu Desafío.\n\n¡Atención! (quedan pocas vacantes para cerrar)\n-\n-\n-\n\n¿Te gustaría bajar de peso? ¡Mira las historias o haz clic en el enlace de la biografía!\n\n#recetastradicionales\n#adelgazarsiesposible\n#adelgazarsaludable\n#adelgazarfacil\n#adelgazarcomiendobien\n#batidosparaadelgazar\n#comidaparaadelgazar\n#quieroperdergrasa\n#recetasparabajardepeso\n#quierobajardepeso\n#quieroadelgazar\n#recetasargentinas\n#recetasrapidas\n#recetasespañolas\n#recetasespanolas\n#recetaespañola\n#recetasmexicanas\n#recetamexicana\n#recetaschilenas\n#recetachilena\n#recetaargentina\n#recetascolombianas\n#recetacolombiana\n#recipe\n#recetas\n#recetassaludables\n#recetasfaciles\n#recetassana\n#recetasdeliciosas\n#recetasketoespañol"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 1.47,
+      "curtidas": 9479,
+      "comentarios": 106,
+      "formato": "REELS",
+      "data": "2026-11-15T05:32:43+0000",
+      "link": "https://www.instagram.com/reel/DfwCOgexyMp/"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 1.39,
+      "curtidas": 9110,
+      "comentarios": 234,
+      "formato": "REELS",
+      "data": "2026-12-03T15:29:57+0000",
+      "link": "https://www.instagram.com/reel/Dgfc9bmMiIU/",
+      "legenda": "Você sabia que dá pra ganhar músculo até aos 90 anos? 💪\n\nNum estudo com 10 pessoas de uma casa de repouso (a mais velha tinha 96 anos), elas esticavam a perna numa cadeira com peso 3 vezes por semana, fazendo 3 séries de 8 repetições. Depois de 8 semanas, o músculo da coxa ficou 9% maior, a força aumentou 174% (quase o triplo), elas andavam 48% mais rápido e duas largaram a bengala.\n\nEsse músculo controla o açúcar no sangue, te põe de pé quando você fica doente e evita quedas. E a partir dos 30 anos o corpo perde de 3 a 8% de músculo a cada 10 anos.\n\nComo fazer: a Organização Mundial da Saúde recomenda treino de força pelo menos 2 dias por semana, inclusive depois dos 65 anos. Pra quem é mais velho, o melhor é começar com a orientação de um profissional, com um peso que deixe as últimas repetições difíceis, mas sem dor.\n\nNunca é tarde pra começar.\n\nSalva e manda pros seus avós ou pros seus pais 💛\n\n#idosos #treinodeforca #musculacao #envelhecimentosaudavel #saude"
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 1.35,
+      "curtidas": 5996,
+      "comentarios": 29,
+      "formato": "REELS",
+      "data": "2026-10-09T15:11:30+0000",
+      "link": "https://www.instagram.com/reel/DeRzHxDxSqP/",
+      "legenda": "💙 ¿Sabías que el citrato de potasio puede ayudar a prevenir los cálculos renales? 🫘\n\nLos cálculos renales se forman cuando ciertas sustancias presentes en la orina se concentran y cristalizan.\n\n💧 El citrato de potasio puede contribuir a la salud renal porque:\n\n✅ Aumenta el citrato en la orina: ayuda a dificultar la formación de determinados cristales.\n\n✅ Reduce el riesgo de nuevos cálculos: especialmente en personas con niveles bajos de citrato urinario.\n\n✅ Modifica la acidez de la orina: puede favorecer la disolución de cálculos de ácido úrico en determinadas condiciones.\n\n✅ Ayuda a prevenir recurrencias: cuando está indicado según el tipo de cálculo y los resultados de los estudios médicos.\n\n⚠️ Importante: el citrato de potasio no elimina todos los tipos de cálculos renales y no es adecuado para todas las personas. Su uso requiere evaluación médica.\n\n🩺 Antes de consumir cualquier tipo de suplemento, consultarlo estrictamente con un médico. #salud #bienestar #vidasana #consejos #kidneystones"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 1.33,
+      "curtidas": 65584,
+      "comentarios": 75,
+      "formato": "REELS",
+      "data": "2026-10-23T17:01:15+0000",
+      "link": "https://www.instagram.com/reel/De2C4uYDOAH/",
+      "legenda": "¿CÓMO NO SABÍAS ESTO ANTES? 3 TRUCOS DE LAVADO QUE SÍ FUNCIONAN\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 1.31,
+      "curtidas": 6809,
+      "comentarios": 38,
+      "formato": "REELS",
+      "data": "2026-09-26T13:37:54+0000",
+      "link": "https://www.instagram.com/reel/DdwKFW9RD6H/",
+      "legenda": "Baja la inflamación con este té ☕️"
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 1.25,
+      "curtidas": 5578,
+      "comentarios": 20,
+      "formato": "REELS",
+      "data": "2026-10-06T16:38:09+0000",
+      "link": "https://www.instagram.com/reel/DeKOhYVTE-h/",
+      "legenda": "El magnesio es importante para los huesos porque participa en la formación y mantenimiento del tejido óseo, ayuda al organismo a utilizar correctamente el calcio y contribuye al funcionamiento normal de la vitamina D. Además, una parte importante del magnesio del cuerpo se almacena en los huesos, por lo que mantener niveles adecuados forma parte de una buena salud ósea. Antes de consumir cualquier tipo de suplementos, consultar estrictamente con su médico. #salud #vidasana #bienestar #consejos #bones"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 1.2,
+      "curtidas": 5795,
+      "comentarios": 561,
+      "formato": "REELS",
+      "data": "2025-11-04T19:23:39+0000",
+      "link": "https://www.instagram.com/reel/DQpWjPtCUSJ/",
+      "legenda": "🔥 ¿Estás en la menopausia y deseas adelgazar sin dietas extremas ni pastillas?\nEste es el método que transforma cuerpos femeninos después de los 40… Solo necesitas comprometerte 1 vez al día con los 3 pilares del programa:\n\n🔹 Alimentación pensada para regular tus hormonas\n🔹 Movimiento estratégico para quemar grasa de forma inteligente\n🔹 Mentalidad renovada para vencer la ansiedad y empoderarte\n\n💥 No es magia, es un sistema probado que ya ha ayudado a cientos de mujeres como tú.\n💬 Comenta “Dieta” o\n🔗 Haz clic en el enlace en la BIOGRAFÍA para obtener tu paso a paso del reto.\n🚨 Cupos limitados solo por esta semana. No lo dejes pasar.\nTu transformación comienza con una decisión poderosa. 💪\n-\n#menopauseweightloss #fitmujer40plus #metabolismoactivo #hormonasanas #mentemujer #transformacionfemenina #vidasaludable #retirofemenino #mujeresenmovimiento #fitmenopause #wellnessmujer #quemagrasaahora #habitosfit #saludfemenina #entrenamientodemujer"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 1.17,
+      "curtidas": 2452,
+      "comentarios": 1616,
+      "formato": "FEED",
+      "data": "2025-10-18T16:04:21+0000",
+      "link": "https://www.instagram.com/p/DP9OUDUDrOM/",
+      "legenda": "🔥 Este truco simple elimina un kilo de grasa abdominal por día 🔥\nNo es magia… es ciencia aplicada al método del Reto 15 Días 💥\nBasado en los 3 pilares del adelgazamiento real:\n🥗 Alimentación inteligente\n💧 Activación metabólica\n🧠 Reprogramación mental\nMiles ya lo están logrando sin pasar hambre ni dejar de comer lo que aman. ✨\n\n👉 Escribe “RETO” en los comentarios para recibir el plan o\n👉 Haz clic en el link de la biografía y empieza hoy tu transformación. 🚀\n💬 Si de verdad quieres resultados, comenta “Yo quiero” y te lo enviamos.\n\n#truco #adelgazarrápido #teparaadelgazar #cómoadelgazar #adelgazarrápido #comoadelgazarlacara #adelgazarinenenglish #jugoverdeparaadelgazar #cafepraadelgazar #salrosadaparaadelgazar #aguadejamaicaparaadelgazar #ayunointermitenteparaadelgazar #omega3 #esquequieroadelgazar #vinagredemanzanaparaadelgazar #estríasadelgazar #omega3sirveparaadelgazar #desintoxicarcuerpo #adelgazarnaturalmente #adelgazarloscachetes #adelgazarlosbrazos #fajasparaadelgazar #espirulinaparaadelgazar #ejerciciosparaadelgazarabdomenycintura #dietaparaperderpeso #cenassaludablesparaperderpeso #bajardepesorapido #dietaparaperderpesorapido #perderpesoeningles #comoadelgazarrápido #retosaludable"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 1.15,
+      "curtidas": 1901,
+      "comentarios": 1755,
+      "formato": "REELS",
+      "data": "2025-11-05T18:07:56+0000",
+      "link": "https://www.instagram.com/reel/DQryq0nCZ9B/",
+      "legenda": "🔥 Té de clavo con limón: el secreto que potencia tu metabolismo y elimina grasa.\nEsta combinación natural ayuda a limpiar el hígado, reducir la inflamación y acelerar la quema de grasa desde los primeros días. 🌿\nForma parte del método del Reto 15 Días, basado en 3 pilares: desintoxicación hepática, activación digestiva y eliminación de grasa por la orina.\n\n💚 Ideal para mujeres que buscan resultados reales sin dietas extremas.\nResultados visibles en solo 15 días.\n\n📥 Escribe “Menu” o haz clic en el enlace de la biografía para acceder al plan y descubrir todos los tés que transforman tu cuerpo desde adentro.\n-\n#TeDeCanela #TeDeManzanilla #TeVerde #TeDeJengibre #TeDeLimon #TeDeJamaica #TeDeCurcuma #TeNegro #TeDeArnica #TeDeLaurel #TeDeTomillo #TeDeLechuga #TeDeBoldo #TeDeCilantro #TeDeOreganoConLimon #TeMatcha #TeDeClavoYLimon\n#TeDeClavo #TeDeClavoParaAdelgazar #TeDeClavoConLimonParaBajarDePeso #TeDeClavoConLimonNatural #TeDeClavoConLimonCasero\n#TeDeClavoConLimonBeneficios\n#TeDeClavoConLimonReceta\n#TeDeClavoConLimonParaQuemarGrasa\n#TeDeClavoConLimonDetox"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 1.14,
+      "curtidas": 1788,
+      "comentarios": 1777,
+      "formato": "REELS",
+      "data": "2025-11-26T20:14:50+0000",
+      "link": "https://www.instagram.com/reel/DRiF4g2iamh/",
+      "legenda": "Cuando ves una imagen así, algo dentro de ti te dice: “Ya basta… es mi momento.” Y es exactamente eso lo que provoca el Reto 15 Días: un punto de quiebre donde tu cuerpo, tu mente y tu energía se alinean. Trabajamos con 3 pilares probados para perder peso rápido: activar tus enzimas digestivas, menús estratégicos que eliminan la hinchazón y infusiones termolipasa que aceleran la quema de grasa. Cuando estos tres pilares se unen, tu metabolismo deja de frenarte y empieza a trabajar a tu favor. Si quieres empezar tu transformación hoy, di “yo quiero” ahora mismo o haz clic en el enlace de la biografía antes de que cierren los cupos. Si quieres recibir el método completo directo en tu inbox, comenta “reto” aquí abajo. \n-\n-\n-\n-\n-\n-\n\n-\n\n-\n\n#retoperderpeso #cambiodevidas15 #adelgazarrápidoes #planquemagrasa #deflatarrapido #dietasemrestricciones #metodofit2025 #quitarhinchazon #activaciondigestiva #menufitparabajar #infusionesquemagrasa #metabolismoreactivado #bajarpesoenespañol #quemargrasaporlaNoche #perdergrasarapidoes #vidasaludable2025 #transformacionenespañol #motivacionfitnesslatam #adelgazarmujereshoy #perderpesofacilhoy #quitargrasavisceral #retosalud2025 #pierdepesorapidohoy #fitnesenespañol #bajarpesosinmiedo #metodotermolipasa #recetasquemagrasaes #planesdetox2025 #pierdepesoen2semanas #resultadosrealesfit"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 1.13,
+      "curtidas": 7318,
+      "comentarios": 89,
+      "formato": "REELS",
+      "data": "2026-11-14T02:29:23+0000",
+      "link": "https://www.instagram.com/reel/DftIWDGRD0h/"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 1.09,
+      "curtidas": 53818,
+      "comentarios": 66,
+      "formato": "REELS",
+      "data": "2026-10-23T12:00:04+0000",
+      "link": "https://www.instagram.com/reel/De1gg91jjrA/",
+      "legenda": "LA DIFERENCIA ENTRE ESTAS TRES TABLAS DE COCINA (MADERA, VIDRIO, PLASTICO)\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 1.07,
+      "curtidas": 7013,
+      "comentarios": 52,
+      "formato": "REELS",
+      "data": "2026-11-11T03:19:37+0000",
+      "link": "https://www.instagram.com/reel/Dflf61Ox6BM/"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 1.06,
+      "curtidas": 52668,
+      "comentarios": 26,
+      "formato": "REELS",
+      "data": "2026-10-21T12:00:03+0000",
+      "link": "https://www.instagram.com/reel/DewW664lLp9/",
+      "legenda": "QUITA FACILMENTE LOS PELOS QUE SE QUEDAN PEGADOS POR TODA TU CASA\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 1.04,
+      "curtidas": 5429,
+      "comentarios": 652,
+      "formato": "FEED",
+      "data": "2026-12-01T23:56:49+0000",
+      "link": "https://www.instagram.com/p/DgbNgXOkYTd/",
+      "legenda": "A evolução física não admite negociação. Ela exige rigor absoluto em quatro frentes inegociáveis.\n\nTreino: Comparecer à academia é o mínimo. O que gera resultado é a intensidade, a técnica impecável e a progressão constante. Se não há desafio ao músculo, não há estímulo para o crescimento.\n\nAlimentação: O corpo é construído com matéria-prima. Sem o aporte correto de proteínas e carboidratos, mantidos com disciplina férrea, você apenas perde tempo. O erro na dieta é a falha no resultado.\n\nDescanso: A transformação ocorre na recuperação. Dormir mal é sabotar seu próprio processo. O crescimento exige um ambiente hormonal e regenerativo que apenas o sono de qualidade proporciona.\n\nHidratação: A água é a fundação do desempenho. A negligência aqui compromete sua força, sua recuperação e a própria estética do seu físico. \n\nA mediocridade reside na falha de um desses pilares. Ou você domina os quatro, ou aceita a estagnação. Chega de desculpas.\n\nSe você quer evolução de verdade, segue o prof.amarelo.💛"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 1.03,
+      "curtidas": 6615,
+      "comentarios": 83,
+      "formato": "REELS",
+      "data": "2026-11-06T00:24:29+0000",
+      "link": "https://www.instagram.com/reel/DfYT11yxbeF/"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 1.03,
+      "curtidas": 5360,
+      "comentarios": 39,
+      "formato": "REELS",
+      "data": "2026-09-20T00:16:48+0000",
+      "link": "https://www.instagram.com/reel/DdfRow2A9-7/",
+      "legenda": "Pon a hervir las semillas de papaya."
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 1.02,
+      "curtidas": 6679,
+      "comentarios": 190,
+      "formato": "REELS",
+      "data": "2026-12-01T12:35:38+0000",
+      "link": "https://www.instagram.com/reel/DgZ_Y4kxq8A/",
+      "legenda": "Você sabia que os gomos do abdômen você já tem, eles só estão escondidos? 🎄\n\nEles aparecem quando a gordura de cima diminui, e isso depende do que você come. Um estudo mostrou que 6 semanas só de abdominais não diminuíram a gordura da barriga. Por isso são duas chaves: o circuito e a comida no controle.\n\nComo fazer (3 rodadas, com 1 minuto de descanso entre elas):\n20 abdominais curtos: sobe só os ombros, mãos do lado da cabeça, sem puxar o pescoço.\n10 elevações de pernas: desce devagar, sem tirar as costas do chão.\n30 escaladores: joelhos no peito, rápido, com o quadril na linha dos ombros.\nPrancha lateral: 20 segundos de cada lado, com o quadril lá em cima.\n30 segundos de canoa.\n\nFaltam 24 dias pro Natal. Até lá: o circuito de 10 minutos e a comida no controle.\n\nSalva pra fazer hoje e manda pra quem quer chegar no Natal com o abdômen em dia 🎁\n\n#abdomen #abdomendefinido #treinoemcasa #semacademia #natal"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 0.99,
+      "curtidas": 5097,
+      "comentarios": 52,
+      "formato": "REELS",
+      "data": "2026-09-08T13:30:30+0000",
+      "link": "https://www.instagram.com/reel/DdBy7y0Ops7/"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 0.98,
+      "curtidas": 5062,
+      "comentarios": 50,
+      "formato": "REELS",
+      "data": "2026-09-26T23:03:49+0000",
+      "link": "https://www.instagram.com/reel/DdxKvOXAJ4s/",
+      "legenda": "Lo que oculta la flor de jamaica."
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 0.97,
+      "curtidas": 6649,
+      "comentarios": 73,
+      "formato": "REELS",
+      "data": "2026-12-04T01:07:06+0000",
+      "link": "https://www.instagram.com/reel/Dgge_hNRwV9/",
+      "legenda": "Você sabia que tomar café às 11 da noite e apagar no sofá pode ter a ver com TDAH? ☕\n\nOs 5 sinais: a montanha de roupa que, na verdade, é o sistema dele; a conversa que começa no trabalho e termina nos pinguins; os mini vícios que começam e acabam do nada; os esquecimentos, até de datas importantes; e o café que acalma em vez de dar gás. Num estudo com tomografias, adultos com TDAH tinham menos receptores de dopamina na parte do cérebro que dá a recompensa, por isso o que é novo vicia tanto.\n\nComo fazer: assiste até o fim e vai contando nos dedos quantos sinais o seu parceiro tem.\n\nIsso não é um diagnóstico, só um profissional faz. Mas entender esses sinais pode explicar muita coisa na rotina de vocês.\n\nSalva pra contar depois e manda pra quem tem um parceiro assim 😅\n\n#tdah #relacionamento #casal #saudemental #psicologia"
+    },
+    {
+      "perfil": "kivenro.flexibility",
+      "seguidores": 2654522,
+      "vezesAcimaDaMedia": 0.97,
+      "curtidas": 52765,
+      "comentarios": 425,
+      "formato": "REELS",
+      "data": "2026-12-02T22:30:19+0000",
+      "link": "https://www.instagram.com/reel/DgdoVUdNvEe/",
+      "legenda": "Try this transition with me\n\nA simple stretching routine to improve your flexibility — with first results in less than 7 days — is waiting for you via the link in my bio ✅\n\nSuitable for all levels, even if you’re starting from zero or feel very stiff, no equipment required ❌\n\n#bakihanma #flexibility #stretching #mobility #yoga"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 0.97,
+      "curtidas": 6356,
+      "comentarios": 44,
+      "formato": "REELS",
+      "data": "2026-11-15T21:49:30+0000",
+      "link": "https://www.instagram.com/reel/Dfxx1viPXvm/"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 0.94,
+      "curtidas": 4830,
+      "comentarios": 42,
+      "formato": "REELS",
+      "data": "2026-09-28T22:43:40+0000",
+      "link": "https://www.instagram.com/reel/Dd2SJFnubzo/"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 0.86,
+      "curtidas": 5550,
+      "comentarios": 61,
+      "formato": "REELS",
+      "data": "2026-11-05T03:56:36+0000",
+      "link": "https://www.instagram.com/reel/DfWHF8txwVu/"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 0.86,
+      "curtidas": 3954,
+      "comentarios": 466,
+      "formato": "REELS",
+      "data": "2026-02-03T20:16:58+0000",
+      "link": "https://www.instagram.com/reel/DUTxAmjjkjR/",
+      "legenda": "Adiós a la grasa abdominal con este movimiento diario… pero recuerda: sin los 3 pilares correctos, los resultados NO llegan. En el Reto 15 Días combinamos activación metabólica, menús personalizados y recetas antiansiedad para que tu cuerpo queme grasa incluso mientras duermes. Este es el método que ya cambió cientos de cuerpos en tiempo récord. ¿Quieres transformar tu abdomen y sentirte liviana, motivada y en control otra vez? Di “yo quiero” o toca el link en la biografía ahora mismo antes de que cerremos cupos. Y si quieres recibirlo directamente, escribe “reto” y te lo envío.\n-\n-\n-\n-\n\n#reto15dias #quemargrasa #adelgazar #perderpeso #vientroplano grasaabdominal motivacionfitness rutinasaludable menussaludables recetassanas quemagrasa transformacionreal transforma2025 metabolicoboost planpersonalizado ansiedadfuera estilodevida saludfemenina cambiodereal menteycuerpo desafiopersonal rutinafacil habitosaludables quedebella mujeresreales resultadosreales perdergrasarapido fitnessenespanol metabolicofuerte nutricioninteligente"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 0.85,
+      "curtidas": 5887,
+      "comentarios": 32,
+      "formato": "FEED",
+      "data": "2026-12-01T19:06:39+0000",
+      "link": "https://www.instagram.com/p/DgasTJ7HXbp/",
+      "legenda": "🧠 Você sabia que o seu sistema nervoso também precisa se recuperar? \n\nO nervo vago é um dos principais componentes do sistema nervoso parassimpático, responsável por favorecer o descanso, a digestão e a recuperação do organismo. Ele conecta o cérebro a diferentes órgãos e participa da regulação da frequência cardíaca, da função digestiva e da resposta inflamatória. \n\nQuando vivemos sob estresse constante, dormimos pouco e não descansamos adequadamente, podemos comprometer a capacidade do nosso organismo de se autorregular. Como você pode favorecer essa regulação de forma natural? \n\n🌬️ Respire lentamente: inspire por 4 segundos e expire por 6 segundos, sem forçar a respiração. \n\n🎶 Cante ou cantarole: essas atividades podem promover o relaxamento por meio do controle respiratório. \n\n💧 Use água fresca no rosto: isso pode gerar uma resposta temporária do sistema nervoso autônomo. \n\n🫂 Cultive conexões sociais saudáveis: passar tempo com pessoas que lhe transmitem segurança pode ajudar a reduzir o estresse. \n\n🍽️ Coma devagar e sem distrações: mastigue bem e dedique tempo suficiente a cada refeição. \n\n🚶‍♀️ Pratique atividade física moderada: caminhar, nadar ou andar de bicicleta pode favorecer a regulação do sistema nervoso. \n\n😴 Priorize o descanso: dormir entre 7 e 9 horas contribui para a recuperação física e mental.\n\nLembre-se de que ter dificuldade para dormir, inchaço abdominal ou estresse persistente não significa, necessariamente, que o seu nervo vago esteja danificado. Esses sintomas podem ter múltiplas causas. Você não precisa viver permanentemente em modo de alerta. \n\nCuidar da alimentação, praticar exercícios, descansar e gerenciar o estresse também fazem parte da construção de um corpo saudável. 📌 \n\nSalve esta publicação e compartilhe com alguém que precise aprender a \"desligar\". \n\nSiga prof.amarelo para mais conteúdos como esse.💛"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 0.81,
+      "curtidas": 3272,
+      "comentarios": 580,
+      "formato": "REELS",
+      "data": "2025-10-23T12:54:21+0000",
+      "link": "https://www.instagram.com/reel/DQJwdcTDuLg/",
+      "legenda": "¿Buscas una dieta que sí funcione y se adapte a tu estilo de vida?\nDescubre un método basado en 3 pilares que te ayudará a bajar de peso sin pasar hambre ni renunciar a lo que te gusta.\nIdeal para mujeres que quieren resultados reales, sin extremos y con salud.\ncomenta Info o\nHaz clic en el enlace de la bio y empieza hoy.\n\n#bajardepeso #dietasaludable #vidasana #adelgazar #comidaconsciente #retosaludable #pierdekilos #vientreplano #nutricionsana #mujeresreales #motivacionfitness #sinrestricciones #resultadosreales #comidareal #habitosaludables #dietaequilibrada #perderpeso #saludfemenina #nuevoshabitos #transformacionfisica #comerbien #bajadepeso #dietafacil #alimentacionsaludable #metabolismoactivo"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 0.8,
+      "curtidas": 3450,
+      "comentarios": 499,
+      "formato": "FEED",
+      "data": "2025-10-21T20:37:06+0000",
+      "link": "https://www.instagram.com/p/DQFb6XPiYG7/",
+      "legenda": "💛 No cambies tu cuerpo por complacer a otros. Cambia tu mente por amor a ti.\n\nTodos tienen una opinión sobre cómo deberías verte:\n“Te sobra barriga.”\n“Te faltan piernas.”\n“Deberías operarte.”\n\nPero... ¿cuándo fue la última vez que tú elegiste por ti? 🪞✨\n\nAsí como eliges qué serie ver en Netflix, elige también qué comentarios entran en tu mente.\n💭 No todos merecen espacio en tu cabeza.\n\nSi decides cambiar algo, que sea porque tú lo quieres, no porque alguien más lo espera.\nTu cuerpo no necesita aprobación, necesita respeto.\nTu valor no se mide por tallas, sino por cómo te miras cuando te sientes bien contigo misma. 🌷\n-\nMiles de personas ya están probando este plan simple de 4 días y aseguran que les ayudó a reducir hinchazón, controlar el apetito y eliminar hasta 4 kg de forma 100% natural 💪\n-\n💬 ¿Quieres el método completo paso a paso para lograrlo?\n👉 Comenta “INFO” aquí abajo y te lo enviaré directamente 📩\n-\n\n#yoelijo #autoestima #autocuidado #amorpropio #motivacionfemenina #mujerreal #cuerporeal #confianza #mentesana #empoderamiento #bellezareal #inspiracion #mujerfuerte #saludemocional #autoaceptacion #amorpormismo #crecimientopersonal #bienestarmental #motivaciondiaria #poderfemenino #amorpuro #sincomparaciones #mequieroasi #vidasana #reflexion #motivacionpositiva #mentepositiva #fuerzainterior #mujerconproposito #bellezasinfiltrar"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 0.79,
+      "curtidas": 2683,
+      "comentarios": 751,
+      "formato": "REELS",
+      "data": "2025-11-12T13:52:14+0000",
+      "link": "https://www.instagram.com/reel/DQ9W_xojjUr/",
+      "legenda": "🔥 ¡Elimina la retención y seca en solo 5 días con el secreto de las japonesas! 🔥\nEste método forma parte del Reto 15 Días, basado en 3 pilares que transforman tu cuerpo:\n1️⃣ Activación de enzimas digestivas para eliminar líquidos y desinflamar.\n2️⃣ Nutrición personalizada que acelera tu metabolismo sin pasar hambre.\n3️⃣ Soporte profesional diario para mantenerte enfocada y motivada.\n💥 En solo días notarás tu abdomen más plano, menos hinchazón y más energía.\n💬 Escribe “Info” si quieres recibir el plan completo.\n👇 O haz clic en el link de la biografía y empieza hoy tu cambio.\n-\n\n#comoadelgazar #teparaadelgazar #cómoadelgazar #adelgazarrápido #comoadelgazarlacara #adelgazarinenglish #jugoverdeparaadelgazar #cafedeadelgazar #salrosadaparaadelgazar #aguadejamaicaparaadelgazar #ayunointermitenteparaadelgazar #omega3 #esquequieroadelgazar #vinagredemanzanaparaadelgazar #estríasdeengordaroadelgazar #omega3sirveparaadelgazar #desintoxicarelcuerpoparaadelgazarnaturalmente #comoadelgazarloscachetes #comoadelgazarlosbrazos #fajasparaadelgazarabdomenycintura #espirulinaparaadelgazar #ejerciciosparaadelgazarabdomenycintura #dietaparaperderpeso #cenasaludablesparaperderpeso #comobajardepesorapido #dietaparaperderpesorapido #perderpesoeningles #comoperderpesorapidoencasa #laavenaengordaoadelgaza #tomarmagnesioengordaoadelgaza"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 0.78,
+      "curtidas": 5076,
+      "comentarios": 37,
+      "formato": "REELS",
+      "data": "2026-11-05T03:47:39+0000",
+      "link": "https://www.instagram.com/reel/DfWGUwRR_dU/",
+      "legenda": "Tu cuerpo te lo agradecerá"
+    },
+    {
+      "perfil": "vida.sanay.cacera",
+      "seguidores": 243631,
+      "vezesAcimaDaMedia": 0.76,
+      "curtidas": 3825,
+      "comentarios": 64,
+      "formato": "REELS",
+      "data": "2026-08-31T18:18:04+0000",
+      "link": "https://www.instagram.com/reel/DcttdIKxDQJ/",
+      "legenda": "El jugo de la juventud \n #SabiasQue #jugo #jugonatural"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 0.74,
+      "curtidas": 2119,
+      "comentarios": 830,
+      "formato": "REELS",
+      "data": "2025-11-08T16:56:52+0000",
+      "link": "https://www.instagram.com/reel/DQzY3QniXzq/",
+      "legenda": "La “dieta del huevo” no llega ni cerca del resultado real que puedes tener cuando tu cuerpo trabaja desde dentro.\nEl Reto 15 Días transforma tu abdomen con 3 pilares científicos comprobados:\n\n✅ Desintoxicación hepática (vaciando toxinas que te inflaman)\n✅ Activación del metabolismo (tu cuerpo quema más incluso en reposo)\n✅ Eliminación de grasa por la orina (tu cintura baja más rápido)\n\nSi quieres el método completo con los pasos exactos, escribe “yo quiero” y te lo envío ahora mismo.\nSi deseas acelerar tu cambio, haz clic en el enlace de la biografía antes de que cierren las plazas.\nY si quieres recibirlo de inmediato, comenta “RETO” ahora mismo.\n\n#comoadelgazar #teparaadelgazar #cómoadelgazar #adelgazarrápido #comoadelgazarlacara #adelgazarinenglish #jugoverdeparaadelgazar #cafeparaadelgazar #salrosadaparaadelgazar #aguadejamaicaparaadelgazar #ayunointermitenteparaadelgazar #omega3 #quieroadelgazar #vinagredeManzana #estriasengordaroadelgazar #omega3adelgazar #desintoxicarcuerpo #comoadelgazarloscachetes #comoadelgazarbrazos #fajasreductoras #espirulinaparaadelgazar #abdomenyCintura #dietaparaperderpeso #cenassaludables #bajardepesorapido #dietarapida  #perderpesorapidoencasa #avenaengordaoadelgaza #magnesioengordaoadelgaza"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 0.71,
+      "curtidas": 4832,
+      "comentarios": 60,
+      "formato": "REELS",
+      "data": "2026-11-29T00:07:33+0000",
+      "link": "https://www.instagram.com/reel/DgTgK17Rue_/",
+      "legenda": "Você sabia que o jeito de olhar pode deixar alguém pensando em você? 👀\n\nO contato visual passa segurança, e uma mudança no olhar desperta curiosidade na outra pessoa.\n\nComo fazer: mantém o contato visual sem ficar nervoso, pisca devagar, foca na testa da pessoa (não nos olhos), volta a olhar nos olhos com um sorriso leve e, depois disso, não olha mais pra ela.\n\nCom prática, você para de travar na frente de quem gosta e passa muito mais confiança.\n\nSalva pra testar e manda pra aquele amigo que trava na frente do crush 😅\n\n#contatovisual #linguagemcorporal #autoconfianca #conquista #psicologia"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 0.71,
+      "curtidas": 4404,
+      "comentarios": 114,
+      "formato": "REELS",
+      "data": "2026-11-23T03:27:45+0000",
+      "link": "https://www.instagram.com/reel/DgEaBJrxqt8/"
+    },
+    {
+      "perfil": "prof.amarelo",
+      "seguidores": 296361,
+      "vezesAcimaDaMedia": 0.68,
+      "curtidas": 4741,
+      "comentarios": 27,
+      "formato": "FEED",
+      "data": "2026-12-02T22:47:34+0000",
+      "link": "https://www.instagram.com/p/DgdqX_skeiT/",
+      "legenda": "O desperdício é um atestado de incompetência na gestão da sua casa. \n\nSe você deixa o que compra apodrecer, você não apenas joga dinheiro fora, mas demonstra falta de disciplina com seus próprios recursos.\n\nA evolução exige rigor. Otimize seu estoque e elimine a inércia que consome o seu padrão. Aplique estes truques de armazenamento e pare de tratar seus suprimentos com desleixo. \n\nSiga prof.amarelo para mais dicas como essas.💪"
+    },
+    {
+      "perfil": "simplesalud.shop",
+      "seguidores": 29646,
+      "vezesAcimaDaMedia": 0.66,
+      "curtidas": 2942,
+      "comentarios": 8,
+      "formato": "REELS",
+      "data": "2026-11-20T22:24:29+0000",
+      "link": "https://www.instagram.com/reel/Df-uGSCz66K/",
+      "legenda": "💧 ¿Sabías que tus hábitos diarios pueden marcar la diferencia en la salud de tus riñones? 🫘\n\nLos cálculos renales pueden provocar dolores intensos, pero existen hábitos que pueden ayudar a reducir el riesgo de desarrollarlos o de que vuelvan a aparecer.\n\n✅ Beber suficiente agua: ayuda a mantener la orina diluida y reduce el riesgo de formación de cálculos.\n\n🍋 Agua con limón: aporta citrato, una sustancia que puede ayudar a prevenir ciertos tipos de cálculos.\n\n🥦 Alimentación equilibrada: una dieta adecuada, especialmente baja en exceso de sodio, es fundamental para cuidar tus riñones.\n\n📘 ¿Quieres aprender más sobre los cálculos renales?\n\nEn Simple Salud creamos Adiós Cálculos Renales, una guía digital con información clara y confiable para comprender sus causas, conocer los tratamientos disponibles y aprender hábitos que ayudan a prevenirlos.\n\n🎁 ¡67% OFF por tiempo limitado!\n\n🔗 Consigue tu guía digital desde el enlace de nuestra biografía.\n\n💙 Cuida tus riñones. La prevención comienza con la información.\n\n#salud #calculosrenales #bienestar #vidasana #consejos"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 0.65,
+      "curtidas": 4202,
+      "comentarios": 51,
+      "formato": "REELS",
+      "data": "2026-11-12T13:41:26+0000",
+      "link": "https://www.instagram.com/reel/DfpL1WSxgE2/"
+    },
+    {
+      "perfil": "recetasfaciles_conbeatriz",
+      "seguidores": 140412,
+      "vezesAcimaDaMedia": 0.62,
+      "curtidas": 3764,
+      "comentarios": 39,
+      "formato": "REELS",
+      "data": "2026-01-27T17:16:40+0000",
+      "link": "https://www.instagram.com/reel/DUBawwXjhpa/",
+      "legenda": "🔥 ¡Adiós excusas, hola resultados en solo 15 días! 🔥\nEl Reto 15 Días se basa en 3 pilares que han transformado miles de vidas:\n✅ Alimentación inteligente para adelgazar sin sufrimiento\n✅ Estrategias para acelerar la quema de grasa\n✅ Rutinas prácticas para perder peso rápido y saludable\n\n💥 Prepárate para ver cambios reales en tu cuerpo y en tu energía. No es magia, es constancia con un método probado.\n-\n\nNo lo pienses más, tu mejor versión comienza HOY. 🚀\n-\n\n#adelgazar #perderpeso #quemagrasa #transformacionfisica #vidasaludable retode15dias nutricionsaludable ejercicioencasa motivacionfit perdergrasa resultadosreales fitnesslatino cuerposaludable habitosaludables pierdepeso adelgazarrapido fitnesslife entrenamientodiario fitnesstips dietasaludable cambiodehabitos vidasana saludmental motivaciondiaria bajardepeso fitnessfemenino fitnessmasculino retofitness perderbarriga fitnesstransformation"
+    },
+    {
+      "perfil": "datosinteresantes.123",
+      "seguidores": 437458,
+      "vezesAcimaDaMedia": 0.6,
+      "curtidas": 29692,
+      "comentarios": 21,
+      "formato": "REELS",
+      "data": "2026-10-24T12:20:03+0000",
+      "link": "https://www.instagram.com/reel/De4HpglkXdr/",
+      "legenda": "🧼 4 TRUCOS PARA QUITAR LA SUCIEDAD MÁS DIFÍCIL DE TUS TENIS\n\n#datosinteresantes #trucoscaseros #aprendizajeparatodos #consejos #entretenimientoeducativo"
+    },
+    {
+      "perfil": "laguarida01",
+      "seguidores": 1507559,
+      "vezesAcimaDaMedia": 0.6,
+      "curtidas": 3893,
+      "comentarios": 29,
+      "formato": "REELS",
+      "data": "2026-11-14T02:29:25+0000",
+      "link": "https://www.instagram.com/reel/DftIZUnxMFW/"
+    }
+  ]
+}
