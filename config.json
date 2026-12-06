@@ -15,6 +15,7 @@
     "@ketoacademia_",
     "@simplesalud.shop"
   ],
+  "perfisExtras": ["@tasty_iri", "@soysaludable", "@fit_happy_sisters", "@_recetasfit", "@recetas.fitpro", "@_recetas.fitnes", "@niieves_fit", "@sergiopeinadotrainer", "@carlosriosq", "@realfooding"],
   "novosPerfisPorSemana": 10,
   "palavraDirect": "RECETA"
 }

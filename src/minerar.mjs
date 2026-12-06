@@ -13,7 +13,7 @@ fs.mkdirSync(dir, { recursive: true });
 // descobertos: { nome: { citado: n, avaliado: data|null, engajamento: %|null, motivo } }
 const desc = fs.existsSync(arqDesc) ? JSON.parse(fs.readFileSync(arqDesc, 'utf8')) : {};
 const limpar = s => s.replace(/^@/, '').toLowerCase();
-const fixos = config.perfisParaMinerar.map(limpar);
+const fixos = [...config.perfisParaMinerar, ...(config.perfisExtras || [])].map(limpar);
 const bons = Object.entries(desc).filter(([, v]) => v.engajamento >= 1).map(([k]) => k);
 const novos = Object.entries(desc).filter(([, v]) => !v.avaliado).sort((a, b) => b[1].citado - a[1].citado)
   .slice(0, config.novosPerfisPorSemana ?? 10).map(([k]) => k);
