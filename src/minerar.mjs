@@ -25,7 +25,7 @@ for (const nome of fila) {
   if (!/^[\w.]{1,30}$/.test(nome)) { falhas.push(`${nome}: nome inválido`); continue; }
   try {
     const { business_discovery: b } = await api('GET', IG_USER_ID, { fields:
-      `business_discovery.username(${nome}){followers_count,media.limit(30){caption,like_count,comments_count,media_product_type,permalink,timestamp}}` });
+      `business_discovery.username(${nome}){followers_count,media.limit(30){caption,like_count,comments_count,view_count,media_product_type,permalink,timestamp}}` });
     const posts = b.media?.data || [];
     const media = posts.reduce((s, m) => s + pontos(m), 0) / (posts.length || 1);
     const engajamento = b.followers_count ? +(100 * media / b.followers_count).toFixed(2) : 0;
@@ -34,7 +34,7 @@ for (const nome of fila) {
     for (const m of posts) {
       achados.push({ perfil: nome, seguidores: b.followers_count,
         vezesAcimaDaMedia: +(pontos(m) / (media || 1)).toFixed(2), curtidas: m.like_count ?? null,
-        comentarios: m.comments_count ?? null, formato: m.media_product_type, data: m.timestamp, link: m.permalink, legenda: m.caption });
+        comentarios: m.comments_count ?? null, visualizacoes: m.view_count ?? null, formato: m.media_product_type, data: m.timestamp, link: m.permalink, legenda: m.caption });
       for (const [, men] of (m.caption || '').matchAll(/@([\w.]{1,30})/g)) {
         const k = men.replace(/\.$/, '').toLowerCase();
         if (k === nome || k === limpar(config.perfil) || fixos.includes(k)) continue;
@@ -63,7 +63,7 @@ perfis.sort((a, b) => b.engajamento - a.engajamento);
 
 fs.writeFileSync(arqDesc, JSON.stringify(desc, null, 2) + '\n');
 fs.writeFileSync(path.join(dir, 'resultado.json'), JSON.stringify({
-  geradoEm: new Date().toISOString(), perfis, hashtags, falhas, achados: achados.slice(0, 80),
+  geradoEm: new Date().toISOString(), perfis, hashtags, falhas, achados: achados.slice(0, 80), todos: achados.map(({ legenda, ...a }) => ({ ...a, legenda: (legenda || '').slice(0, 300) })),
 }, null, 2) + '\n');
 console.log(`${perfis.length} perfis lidos, ${achados.length} posts, ${hashtags.length} hashtags; ${falhas.length} falhas`);
 falhas.forEach(f => console.error('! ' + f));
