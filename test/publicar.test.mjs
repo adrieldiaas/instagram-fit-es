@@ -13,7 +13,7 @@ async function rodar(script, { posts = {}, config = {}, falharEm, copiar } = {})
   const raiz = fs.mkdtempSync(path.join(os.tmpdir(), 'igtest-'));
   if (copiar) fs.cpSync(path.join(copiar, 'mineracao'), path.join(raiz, 'mineracao'), { recursive: true });
   const base = JSON.parse(fs.readFileSync(path.resolve(src, '../config.json')));
-  fs.writeFileSync(path.join(raiz, 'config.json'), JSON.stringify({ ...base, ...config }));
+  fs.writeFileSync(path.join(raiz, 'config.json'), JSON.stringify({ ...base, perfisExtras: [], ...config }));
   for (const [id, { arquivos, ...d }] of Object.entries(posts)) {
     const p = path.join(raiz, 'posts', id); fs.mkdirSync(p, { recursive: true });
     fs.writeFileSync(path.join(p, 'post.json'), JSON.stringify(d));
