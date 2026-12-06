@@ -17,6 +17,7 @@ Os horários do `config.json` (fuso -05:00) caem na manhã, almoço e noite da A
 - `tipo`: `imagem`, `carrossel` (2 a 10 telas) ou `reel` (4 a 8 telas).
 - `data`: com fuso. `estado`: rascunho, aprovado, publicando, publicado, erro.
 - `legenda`: gancho na 1ª linha, texto curto, uma pergunta ou convite, 3 a 5 hashtags.
+- Há uma automação do Meta Business Suite que manda Direct quando alguém comenta a palavra `palavraDirect` do `config.json`. Em posts de receita, feche a legenda com "Comenta <PALAVRA> y te envío la receta completa por mensaje 📩" e não ponha a receita inteira na legenda.
 - `telas`: `{etiqueta, titulo, texto, lista, foto}`. Título até 8 palavras; lista até 5 itens curtos. `foto` é um arquivo em `fotos/` dentro da pasta do post, tirada pela própria conta ou de uso livre.
 - Repost: adicione `repost: {autor: "@nome", autorizacao: "data e como autorizou"}`, cite o autor na legenda e coloque o JPG/MP4 na pasta. Nunca invente autorização. Sem prova, não reposte.
 
